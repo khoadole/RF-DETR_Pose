@@ -1,0 +1,19 @@
+*.pyc
+*.pth
+__pycache__/
+
+# Better on for testing
+/a_References/
+/rfdetr_pose_v1/
+
+# Architecture testing
+RFDETRPose_architecture.png
+RFDETRPose_architecture.txt
+
+architecture_rfdetr_default.py
+architecture_rfdetr_pose.py
+architecture_rfdetr.txt
+
+output.txt
+detr_pose.py
+config_pose.py
